@@ -11,8 +11,8 @@ I test Active Directory environments and web applications, and I build the tooli
 <br/>
 
 <a href="https://linkedin.com/in/shammari"><img src="https://img.shields.io/badge/LinkedIn-shammari-141414?style=flat-square&logo=linkedin&logoColor=FFECD2"/></a>
-<a href="https://xl337x.github.io/TheCompleteMahdiestaArsenal/"><img src="https://img.shields.io/badge/Arsenal-live-141414?style=flat-square&logo=githubpages&logoColor=FFECD2"/></a>
-<a href="https://github.com/xl337x?tab=achievements"><img src="https://img.shields.io/badge/Achievements-view-141414?style=flat-square&logo=github&logoColor=FFECD2"/></a>
+<a href="https://mahdiesta.github.io/TheCompleteMahdiestaArsenal/"><img src="https://img.shields.io/badge/Arsenal-live-141414?style=flat-square&logo=githubpages&logoColor=FFECD2"/></a>
+<a href="https://github.com/mahdiesta?tab=achievements"><img src="https://img.shields.io/badge/Achievements-view-141414?style=flat-square&logo=github&logoColor=FFECD2"/></a>
 
 <br/>
 
@@ -24,7 +24,7 @@ I test Active Directory environments and web applications, and I build the tooli
 <tr>
 <td width="760">
 
-**[CVE-2023-31902](https://github.com/xl337x/CVE-2023-31902)** &nbsp;·&nbsp; Mobile Mouse 3.6.0.4
+**[CVE-2023-31902](https://github.com/mahdiesta/CVE-2023-31902)** &nbsp;·&nbsp; Mobile Mouse 3.6.0.4
 
 Pre-auth RCE. My own CVE. No credentials required.
 
@@ -42,35 +42,35 @@ Pre-auth RCE. My own CVE. No credentials required.
 
 <table align="center">
 <tr>
-<td width="250"><b><a href="https://github.com/xl337x/TheCompleteMahdiestaArsenal">TheCompleteMahdiestaArsenal</a></b></td>
+<td width="250"><b><a href="https://github.com/mahdiesta/TheCompleteMahdiestaArsenal">TheCompleteMahdiestaArsenal</a></b></td>
 <td>Browser-based offensive security reference. 15 modules, 325+ AD commands, live variable substitution across every command.</td>
 </tr>
 <tr>
-<td><b><a href="https://github.com/xl337x/recon-live">recon-live</a></b></td>
+<td><b><a href="https://github.com/mahdiesta/recon-live">recon-live</a></b></td>
 <td>Live recon and attack-surface mapping engine. Full pipeline with real-time SSE dashboard, confirmed-only vuln testing, nuclei intel, interactsh OOB.</td>
 </tr>
 <tr>
-<td><b><a href="https://github.com/xl337x/uploadpwner">uploadpwner</a></b> <sub>v6.0</sub></td>
+<td><b><a href="https://github.com/mahdiesta/uploadpwner">uploadpwner</a></b> <sub>v6.0</sub></td>
 <td>Universal file upload exploitation framework. Threaded two-phase matrix, smart mode, character injection, interactive webshell.</td>
 </tr>
 <tr>
-<td><b><a href="https://github.com/xl337x/AuthFinder">AuthFinder</a></b></td>
+<td><b><a href="https://github.com/mahdiesta/AuthFinder">AuthFinder</a></b></td>
 <td>Multi-protocol access discovery and command execution engine. WinRM, SMBexec, WMI, PsExec, ATExec, MSSQL, RDP, SSH.</td>
 </tr>
 <tr>
-<td><b><a href="https://github.com/xl337x/ADtest">ADtest</a></b></td>
+<td><b><a href="https://github.com/mahdiesta/ADtest">ADtest</a></b></td>
 <td>Two-phase Active Directory toolkit. DC discovery, then full enumeration with logging, plus an HTML command generator.</td>
 </tr>
 <tr>
-<td><b><a href="https://github.com/xl337x/ExternalPentest">ExternalPentest</a></b></td>
+<td><b><a href="https://github.com/mahdiesta/ExternalPentest">ExternalPentest</a></b></td>
 <td>OSINT dork arsenal. 200+ queries across Google, GitHub, Shodan, Censys and more, organised by recon category.</td>
 </tr>
 <tr>
-<td><b><a href="https://github.com/xl337x/universal-archive-manager">universal-archive-manager</a></b></td>
+<td><b><a href="https://github.com/mahdiesta/universal-archive-manager">universal-archive-manager</a></b></td>
 <td>One CLI to extract, analyse, repair and crack archives. Magic-byte detection, works even on renamed files.</td>
 </tr>
 <tr>
-<td><b><a href="https://github.com/xl337x/Wizard-Octopus">Wizard-Octopus</a></b></td>
+<td><b><a href="https://github.com/mahdiesta/Wizard-Octopus">Wizard-Octopus</a></b></td>
 <td>Multi-tenant IOC blocker for Microsoft Defender. Python-generated PowerShell, OAuth2, auto-defang repair.</td>
 </tr>
 </table>
@@ -83,7 +83,7 @@ Pre-auth RCE. My own CVE. No credentials required.
 
 <table align="center">
 <tr>
-<td width="250"><b><a href="https://github.com/xl337x/DeskView">DeskView</a></b> <sub>C#</sub></td>
+<td width="250"><b><a href="https://github.com/mahdiesta/DeskView">DeskView</a></b> <sub>C#</sub></td>
 <td>See and use your other computer's screen on any monitor, in both directions, on top of Deskflow.</td>
 </tr>
 </table>
@@ -109,12 +109,12 @@ Pre-auth RCE. My own CVE. No credentials required.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=FFECD2&text=05%20%C2%B7%20ACTIVITY&fontSize=22&fontColor=141414&fontAlignY=55&stroke=141414&strokeWidth=2" width="100%"/>
 
-<img src="https://streak-stats.demolab.com?user=xl337x&background=FFECD2&border=141414&stroke=141414&ring=141414&fire=141414&currStreakNum=141414&sideNums=141414&currStreakLabel=141414&sideLabels=141414&dates=141414&border_radius=0" alt="streak" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=mahdiesta&background=FFECD2&border=141414&stroke=141414&ring=141414&fire=141414&currStreakNum=141414&sideNums=141414&currStreakLabel=141414&sideLabels=141414&dates=141414&border_radius=0" alt="streak" width="100%"/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xl337x/xl337x/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xl337x/xl337x/output/github-snake.svg"/>
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/xl337x/xl337x/output/github-snake.svg" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahdiesta/mahdiesta/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahdiesta/mahdiesta/output/github-snake.svg"/>
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/mahdiesta/mahdiesta/output/github-snake.svg" width="100%"/>
 </picture>
 
 </div>
