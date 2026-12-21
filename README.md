@@ -1,120 +1,45 @@
-<div align="center">
+# Mahdi Al Abdallah
 
-<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=700&size=28&duration=4000&pause=4000&color=141414&background=FFECD2&center=true&vCenter=true&width=760&height=60&repeat=false&lines=i+go+where+the+permissions+end." alt="i go where the permissions end."/>
+Penetration Tester at Wizard Cyber. I test web applications, networks, Active Directory, and Azure environments, and I build the tools I use to do it.
 
-I test Active Directory environments and web applications, and I build the tooling I use to do it.
+[LinkedIn](https://linkedin.com/in/shammari) | [OffSec credentials](https://credentials.offsec.com/profile/leet/wallet) | [Published articles](https://wizardcyber.com/authors/mahdi-alabdallah/)
 
-**OSCP+ · OSCP · eCPPT · eWPT · eCIR · SC-200 · SC-300 · AZ-500**
-<br/>
-<sub>B.Sc. Network Engineering & Security, Jordan University of Science and Technology</sub>
+## Certifications
 
-<br/>
+| Area | Certifications |
+| --- | --- |
+| Offensive security | OSCP+, OSCP, OSWP, eCPPT, eWPT |
+| Incident response | eCIR |
+| Microsoft security | AZ-500, SC-200, SC-300 |
 
-<a href="https://linkedin.com/in/shammari"><img src="https://img.shields.io/badge/LinkedIn-shammari-141414?style=flat-square&logo=linkedin&logoColor=FFECD2"/></a>
-<a href="https://mahdiesta.github.io/TheCompleteMahdiestaArsenal/"><img src="https://img.shields.io/badge/Arsenal-live-141414?style=flat-square&logo=githubpages&logoColor=FFECD2"/></a>
-<a href="https://github.com/mahdiesta?tab=achievements"><img src="https://img.shields.io/badge/Achievements-view-141414?style=flat-square&logo=github&logoColor=FFECD2"/></a>
+B.Sc. Network Engineering and Security, Jordan University of Science and Technology
 
-<br/>
+## Projects
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=FFECD2&text=01%20%C2%B7%20DISCLOSED&fontSize=22&fontColor=141414&fontAlignY=55&stroke=141414&strokeWidth=2" width="100%"/>
+| Project | Description |
+| --- | --- |
+| [TheCompleteMahdiestaArsenal](https://github.com/mahdiesta/TheCompleteMahdiestaArsenal) | Browser-based offensive security reference with 15 modules and 325+ Active Directory commands. [Live version](https://mahdiesta.github.io/TheCompleteMahdiestaArsenal/) |
+| [OSWP cheat sheet](https://github.com/mahdiesta/oswp) | Wireless penetration testing reference. [Live version](https://mahdiesta.github.io/oswp) |
+| [recon-live](https://github.com/mahdiesta/recon-live) | Reconnaissance and attack surface mapping engine with a real-time dashboard. |
+| [AuthFinder](https://github.com/mahdiesta/AuthFinder) | Access discovery and command execution across WinRM, SMB, WMI, MSSQL, RDP, and SSH. |
+| [ADtest](https://github.com/mahdiesta/ADtest) | Active Directory discovery and enumeration toolkit with logging. |
+| [uploadpwner](https://github.com/mahdiesta/uploadpwner) | File upload vulnerability testing framework. |
+| [ExternalPentest](https://github.com/mahdiesta/ExternalPentest) | 200+ OSINT search queries, organised by reconnaissance category. |
+| [Wizard-Octopus](https://github.com/mahdiesta/Wizard-Octopus) | Multi-tenant IOC blocking for Microsoft Defender. |
+| [universal-archive-manager](https://github.com/mahdiesta/universal-archive-manager) | Command-line tool to extract, analyse, repair, and recover archives. |
+| [DeskView](https://github.com/mahdiesta/DeskView) | Windows screen sharing between computers, built on top of Deskflow. |
 
-</div>
+## Open source and exploit work
 
-<table align="center">
-<tr>
-<td width="760">
+- **WiFiChallenge Lab:** contributed automatic recovery for the lab's Apache service, released in v2.5 ([PR #37](https://github.com/r4ulcl/WiFiChallengeLab-docker/pull/37), submitted as @xmahdiesta).
+- **[CVE-2023-31902](https://github.com/mahdiesta/CVE-2023-31902), Mobile Mouse 3.6.0.4:** corrected version of the public exploit. Original exploit by Chokri Hammedi ([EDB-51010](https://www.exploit-db.com/exploits/51010)).
 
-**[CVE-2023-31902](https://github.com/mahdiesta/CVE-2023-31902)** &nbsp;·&nbsp; Mobile Mouse 3.6.0.4
+## Tools and technologies
 
-Pre-auth RCE. My own CVE. No credentials required.
+- **Languages:** Python, Bash, PowerShell, C#, JavaScript
+- **Offensive tooling:** Burp Suite, Metasploit, BloodHound, Impacket, NetExec, Wireshark
+- **Platforms:** Kali Linux, Azure, Entra ID, Microsoft Defender, Docker
 
-</td>
-</tr>
-</table>
+---
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=FFECD2&text=02%20%C2%B7%20ARSENAL&fontSize=22&fontColor=141414&fontAlignY=55&stroke=141414&strokeWidth=2" width="100%"/>
-
-<sub><i>Authorized testing only.</i></sub>
-
-</div>
-
-<table align="center">
-<tr>
-<td width="250"><b><a href="https://github.com/mahdiesta/TheCompleteMahdiestaArsenal">TheCompleteMahdiestaArsenal</a></b></td>
-<td>Browser-based offensive security reference. 15 modules, 325+ AD commands, live variable substitution across every command.</td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/mahdiesta/recon-live">recon-live</a></b></td>
-<td>Live recon and attack-surface mapping engine. Full pipeline with real-time SSE dashboard, confirmed-only vuln testing, nuclei intel, interactsh OOB.</td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/mahdiesta/uploadpwner">uploadpwner</a></b> <sub>v6.0</sub></td>
-<td>Universal file upload exploitation framework. Threaded two-phase matrix, smart mode, character injection, interactive webshell.</td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/mahdiesta/AuthFinder">AuthFinder</a></b></td>
-<td>Multi-protocol access discovery and command execution engine. WinRM, SMBexec, WMI, PsExec, ATExec, MSSQL, RDP, SSH.</td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/mahdiesta/ADtest">ADtest</a></b></td>
-<td>Two-phase Active Directory toolkit. DC discovery, then full enumeration with logging, plus an HTML command generator.</td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/mahdiesta/ExternalPentest">ExternalPentest</a></b></td>
-<td>OSINT dork arsenal. 200+ queries across Google, GitHub, Shodan, Censys and more, organised by recon category.</td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/mahdiesta/universal-archive-manager">universal-archive-manager</a></b></td>
-<td>One CLI to extract, analyse, repair and crack archives. Magic-byte detection, works even on renamed files.</td>
-</tr>
-<tr>
-<td><b><a href="https://github.com/mahdiesta/Wizard-Octopus">Wizard-Octopus</a></b></td>
-<td>Multi-tenant IOC blocker for Microsoft Defender. Python-generated PowerShell, OAuth2, auto-defang repair.</td>
-</tr>
-</table>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=FFECD2&text=03%20%C2%B7%20OFF%20THE%20CLOCK&fontSize=22&fontColor=141414&fontAlignY=55&stroke=141414&strokeWidth=2" width="100%"/>
-
-</div>
-
-<table align="center">
-<tr>
-<td width="250"><b><a href="https://github.com/mahdiesta/DeskView">DeskView</a></b> <sub>C#</sub></td>
-<td>See and use your other computer's screen on any monitor, in both directions, on top of Deskflow.</td>
-</tr>
-</table>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=FFECD2&text=04%20%C2%B7%20STACK&fontSize=22&fontColor=141414&fontAlignY=55&stroke=141414&strokeWidth=2" width="100%"/>
-
-<img src="https://skillicons.dev/icons?i=python,bash,powershell,cs,js,html,linux,kali,azure,docker,git&perline=11" alt="stack"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Burp_Suite-141414?style=flat-square&logo=burpsuite&logoColor=FFECD2"/>
-<img src="https://img.shields.io/badge/Metasploit-141414?style=flat-square&logo=metasploit&logoColor=FFECD2"/>
-<img src="https://img.shields.io/badge/BloodHound-141414?style=flat-square"/>
-<img src="https://img.shields.io/badge/Impacket-141414?style=flat-square"/>
-<img src="https://img.shields.io/badge/NetExec-141414?style=flat-square"/>
-<img src="https://img.shields.io/badge/Wireshark-141414?style=flat-square&logo=wireshark&logoColor=FFECD2"/>
-<img src="https://img.shields.io/badge/Microsoft_Defender-141414?style=flat-square&logo=microsoft&logoColor=FFECD2"/>
-<img src="https://img.shields.io/badge/Entra_ID-141414?style=flat-square&logo=microsoftazure&logoColor=FFECD2"/>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=FFECD2&text=05%20%C2%B7%20ACTIVITY&fontSize=22&fontColor=141414&fontAlignY=55&stroke=141414&strokeWidth=2" width="100%"/>
-
-<img src="https://streak-stats.demolab.com?user=mahdiesta&background=FFECD2&border=141414&stroke=141414&ring=141414&fire=141414&currStreakNum=141414&sideNums=141414&currStreakLabel=141414&sideLabels=141414&dates=141414&border_radius=0" alt="streak" width="100%"/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahdiesta/mahdiesta/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahdiesta/mahdiesta/output/github-snake.svg"/>
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/mahdiesta/mahdiesta/output/github-snake.svg" width="100%"/>
-</picture>
-
-</div>
+All tools are intended for authorized security testing only.
