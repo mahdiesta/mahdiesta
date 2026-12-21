@@ -40,12 +40,6 @@ B.Sc. Network Engineering and Security, Jordan University of Science and Technol
 - **WiFiChallenge Lab:** contributed automatic recovery for the lab's Apache service, released in v2.5 ([PR #37](https://github.com/r4ulcl/WiFiChallengeLab-docker/pull/37), submitted as @xmahdiesta).
 - **[CVE-2023-31902](https://github.com/mahdiesta/CVE-2023-31902), Mobile Mouse 3.6.0.4:** corrected version of the public exploit. Original exploit by Chokri Hammedi ([EDB-51010](https://www.exploit-db.com/exploits/51010)).
 
-## Tools and technologies
-
-- **Languages:** Python, Bash, PowerShell, C#, JavaScript
-- **Offensive tooling:** Burp Suite, Metasploit, BloodHound, Impacket, NetExec, Wireshark
-- **Platforms:** Kali Linux, Azure, Entra ID, Microsoft Defender, Docker
-
 ---
 
 All tools are intended for authorized security testing only.
